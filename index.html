@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Favo — O bairro em um só lugar</title>
+<meta name="description" content="Favo: negócios locais, blog do bairro e agenda da semana, tudo em um só lugar.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐝</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topbar-blur"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark">favo</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#negocios">Negócios</a>
+      <a href="#blog">Blog</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#comunidade">Comunidade</a>
+      <a href="#contato" class="nav-cta">Anunciar negócio</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-inner reveal">
+      <p class="eyebrow">O seu bairro, em um só lugar</p>
+      <h1>Favo.</h1>
+      <p class="hero-sub">Negócios locais, histórias do bairro e a agenda da semana — feito para fortalecer quem está pertinho de você.</p>
+      <div class="hero-actions">
+        <a href="#negocios" class="btn btn-primary">Explorar negócios</a>
+        <a href="#contato" class="btn btn-ghost">Anunciar meu negócio</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats reveal">
+    <div class="stat">
+      <span class="stat-num">180+</span>
+      <span class="stat-label">negócios locais</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">32</span>
+      <span class="stat-label">eventos este mês</span>
+    </div>
+    <div class="stat">
+      <span class="stat-num">4.200</span>
+      <span class="stat-label">vizinhos conectados</span>
+    </div>
+  </section>
+
+  <!-- NEGÓCIOS -->
+  <section class="section" id="negocios">
+    <div class="section-head reveal">
+      <p class="eyebrow">Classificados</p>
+      <h2>Negócios do bairro</h2>
+      <p class="section-sub">Descubra quem faz o bairro funcionar — do padeiro ao encanador, tudo pertinho de casa.</p>
+    </div>
+
+    <div class="filters reveal" id="filters">
+      <button class="chip active" data-filter="todos">Todos</button>
+      <button class="chip" data-filter="alimentacao">Alimentação</button>
+      <button class="chip" data-filter="servicos">Serviços</button>
+      <button class="chip" data-filter="saude">Saúde & bem-estar</button>
+      <button class="chip" data-filter="casa">Casa & reforma</button>
+      <button class="chip" data-filter="moda">Moda & beleza</button>
+    </div>
+
+    <div class="grid business-grid" id="businessGrid"></div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section alt" id="blog">
+    <div class="section-head reveal">
+      <p class="eyebrow">Histórias</p>
+      <h2>Blog do bairro</h2>
+      <p class="section-sub">Novidades, memórias e gente boa que faz parte da nossa vizinhança.</p>
+    </div>
+
+    <div class="grid blog-grid" id="blogGrid"></div>
+  </section>
+
+  <!-- AGENDA -->
+  <section class="section" id="agenda">
+    <div class="section-head reveal">
+      <p class="eyebrow">Fica ligado</p>
+      <h2>Agenda da semana</h2>
+      <p class="section-sub">O que está rolando no bairro nos próximos dias.</p>
+    </div>
+
+    <div class="day-tabs reveal" id="dayTabs"></div>
+    <div class="agenda-list" id="agendaList"></div>
+  </section>
+
+  <!-- COMUNIDADE -->
+  <section class="section alt community" id="comunidade">
+    <div class="community-inner reveal">
+      <p class="eyebrow">Nosso propósito</p>
+      <h2>Feito para fortalecer o comércio local</h2>
+      <p class="section-sub">
+        O Favo existe para que dinheiro, tempo e atenção fiquem no bairro. Quanto mais vizinhos descobrem
+        e apoiam negócios locais, mais forte fica a nossa comunidade.
+      </p>
+
+      <div class="community-grid">
+        <div class="community-card">
+          <div class="community-icon">①</div>
+          <h3>Descubra</h3>
+          <p>Encontre negócios de confiança recomendados por quem mora perto.</p>
+        </div>
+        <div class="community-card">
+          <div class="community-icon">②</div>
+          <h3>Conecte</h3>
+          <p>Fale direto com donos de negócios e vizinhos organizadores de eventos.</p>
+        </div>
+        <div class="community-card">
+          <div class="community-icon">③</div>
+          <h3>Fortaleça</h3>
+          <p>Cada compra local é um voto de confiança no futuro do seu bairro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO / CADASTRO -->
+  <section class="section cta-section" id="contato">
+    <div class="cta-inner reveal">
+      <h2>Tem um negócio no bairro?</h2>
+      <p class="section-sub">Cadastre-se gratuitamente e apareça para milhares de vizinhos.</p>
+      <form class="signup-form" id="signupForm">
+        <input type="text" placeholder="Nome do negócio" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <button type="submit" class="btn btn-primary">Quero anunciar</button>
+      </form>
+      <p class="form-note" id="formNote"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="logo-mark small">favo</span>
+    <p>Feito com carinho pelo e para o bairro.</p>
+    <div class="footer-links">
+      <a href="#negocios">Negócios</a>
+      <a href="#blog">Blog</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#comunidade">Comunidade</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
